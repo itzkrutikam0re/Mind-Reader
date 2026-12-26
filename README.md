@@ -168,6 +168,21 @@ Play Mind Reader:https://itzkrutikam0re.github.io/Mind-Reader/
 ![Winner Analysis](./screenshots/winner%20analysis.png)
 
 
+📊 Experiment Data
+
+The experiment data collected during the testing of Mind Reader is available in the "Data" folder.
+
+The folder contains CSV files recording the results of the Rock-Paper-Scissors experiments conducted with 20 participants.
+
+These datasets are used to:
+
+- Analyse the AI's performance in Learning Mode and Random Mode.
+- Compare AI wins, player wins, and draws.
+- Evaluate the prediction strategies.
+- Support the experimental results presented in this project.
+
+"View Experiment Data (CSV Files)" (./Data/)
+
 👨‍💻 Project Information
 
 - Project: Mind Reader
