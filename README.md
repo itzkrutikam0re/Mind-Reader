@@ -181,7 +181,7 @@ These datasets are used to:
 - Evaluate the prediction strategies.
 - Support the experimental results presented in this project.
 
-"View Experiment Data (CSV Files)" (./Data/)
+"View Experiment Data (CSV Files)" https://github.com/itzkrutikam0re/Mind-Reader/tree/main/Data
 
 👨‍💻 Project Information
 
