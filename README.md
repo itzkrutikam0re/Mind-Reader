@@ -144,6 +144,27 @@ This project demonstrates the practical application of JavaScript, data storage,
 
 Play Mind Reader:https://itzkrutikam0re.github.io/Mind-Reader/
 
+🖼️ Project Screenshots
+
+1. Homepage
+
+"Homepage" (./screenshots/homepage.png)
+
+2. About Project
+
+"About Project" (./screenshots/about%20project.png)
+
+3. Scoreboard
+
+"Scoreboard" (./screenshots/Scoreboard.png)
+
+4. Move History
+
+"Move History" (./screenshots/move%20history.png)
+
+5. Winner Analysis
+
+"Winner Analysis" (./screenshots/winner%20analysis.png)
 👨‍💻 Project Information
 
 - Project: Mind Reader
