@@ -183,6 +183,13 @@ These datasets are used to:
 
 "View Experiment Data (CSV Files)" https://github.com/itzkrutikam0re/Mind-Reader/tree/main/Data
 
+
+🎥 Project Demo Video
+
+Watch the complete demonstration of my Mind Reader project:
+
+"▶ Watch Mind Reader Demo on YouTube" https://youtu.be/4lAJsnCvNR4
+
 👨‍💻 Project Information
 
 - Project: Mind Reader
