@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mind Reader | AI Prediction Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>MIND READER</h1>
+        <p>Can You Outsmart Artificial Intelligence?</p>
+    </header>
+
+    <main>
+<section class="experiment">
+
+    <h2>PLAYER EXPERIMENT</h2>
+
+    <label for="playerName">Participant ID:</label>
+
+    <input
+        type="text"
+        id="playerName"
+        placeholder="Example: P01"
+    >
+<button id="exportResultsButton">
+    DOWNLOAD EXPERIMENT RESULTS
+</button>
+
+<p id="experimentStatus">
+    Experiment results will appear here.
+</p>
+</section>
+        <section class="welcome">
+
+            <h2>Welcome to Mind Reader</h2>
+
+            <p>
+                Challenge a computer that learns
+                your playing patterns.
+            </p>
+
+            <button id="startButton">START GAME</button>
+
+        </section>
+
+
+        <section class="game">
+
+            <h2>Choose Your Move</h2>
+
+            <div class="choices">
+
+                <button class="choice" data-move="rock">
+                    ROCK
+                </button>
+
+                <button class="choice" data-move="paper">
+                    PAPER
+                </button>
+
+                <button class="choice" data-move="scissors">
+                    SCISSORS
+                </button>
+
+            </div>
+
+            <div id="result">
+                Your result will appear here.
+            </div>
+
+        </section>
+
+
+        <section class="scoreboard">
+
+            <h2>Scoreboard</h2>
+
+            <div class="scores">
+
+                <div>
+                    <h3>PLAYER</h3>
+                    <p id="playerScore">0</p>
+                </div>
+
+                <div>
+                    <h3>AI</h3>
+                    <p id="aiScore">0</p>
+                </div>
+
+                <div>
+                    <h3>DRAWS</h3>
+                    <p id="drawScore">0</p>
+                </div>
+
+            </div>
+
+            <div class="win-rate">
+
+                <h3>COMPUTER WIN RATE</h3>
+
+                <div class="progress-background">
+                    <div id="winRateBar"></div>
+                </div>
+
+                <p id="winRateText">0%</p>
+
+            </div>
+
+        </section>
+      <button id="resetButton">RESET GAME</button>
+<section class="history">
+
+    <h2>YOUR MOVE HISTORY</h2>
+
+    <div id="moveHistory">
+        No moves played yet.
+    </div>
+
+</section>
+    </main>
+
+<section class="strategy-comparison">
+
+    <h2>STRATEGY COMPARISON</h2>
+
+    <div class="strategy-box">
+        <h3>Frequency Mode</h3>
+        <p>AI Wins: <span id="frequencyWins">0</span></p>
+        <p>Player Wins: <span id="frequencyLosses">0</span></p>
+        <p>Draws: <span id="frequencyDraws">0</span></p>
+    </div>
+
+    <div class="strategy-box">
+        <h3>Pattern Mode</h3>
+        <p>AI Wins: <span id="patternWins">0</span></p>
+        <p>Player Wins: <span id="patternLosses">0</span></p>
+        <p>Draws: <span id="patternDraws">0</span></p>
+    </div>
+
+    <div class="strategy-box">
+        <h3>Random Mode</h3>
+        <p>AI Wins: <span id="randomWins">0</span></p>
+        <p>Player Wins: <span id="randomLosses">0</span></p>
+        <p>Draws: <span id="randomDraws">0</span></p>
+    </div>
+
+</section>
+  <section class="winner-analysis">
+
+    <h2>🏆 WINNER ANALYSIS</h2>
+
+    <h3 id="bestStrategy">Waiting for results...</h3>
+
+    <p id="analysisMessage">
+        Play games in all three modes to compare their performance.
+    </p>
+
+  </section>
+  <section class="project-info"><h2>ABOUT THE PROJECT</h2>
+
+<h3>Project Objective</h3>
+<p>
+    To develop a behaviour-based Rock-Paper-Scissors game
+    that studies player moves and predicts their next move.
+</p>
+
+<h3>Technologies Used</h3>
+<p>HTML, CSS and JavaScript</p>
+
+<h3>How Does Mind Reader Work?</h3>
+<p>
+    The computer remembers previous player moves.
+    It analyses move frequency and repeated patterns
+    to predict the player's next move.
+</p>
+
+<h3>Project Conclusion</h3>
+<p>
+    This project demonstrates how simple prediction
+    techniques can analyse player behaviour and compare
+    different computer strategies.
+</p>
+
+  </section>
+    <footer>
+        <p>Mind Reader | Behaviour Prediction Project</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
