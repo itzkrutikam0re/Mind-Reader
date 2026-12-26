@@ -41,4 +41,4 @@ The purpose of this project is to understand how simple behaviour patterns and p
 
 Developed By
 
-FY BSc IT Student
+FY BSc DS Student
